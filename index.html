@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vishesh Verma – Web Developer</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f6f7f4;--surface:#ffffff;--text:#16201a;--muted:#55635a;--line:#d9ded7;--accent:#1f5f3f;
+--wet:#2e8b57;--dry:#2f6fb5;--ew:#d08a12;--haz:#c4402f;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#111815;--surface:#18221d;--text:#e9efea;--muted:#9aaba1;--line:#2a372f;--accent:#6fd09b;--wet:#4cc084;--dry:#6aa6ec;--ew:#e8a93a;--haz:#ee7463;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#111815;--surface:#18221d;--text:#e9efea;--muted:#9aaba1;--line:#2a372f;--accent:#6fd09b;--wet:#4cc084;--dry:#6aa6ec;--ew:#e8a93a;--haz:#ee7463;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.65 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:860px;margin:0 auto;padding:0 1.25rem}
+header.top{padding:4.5rem 0 2.5rem}
+h1{font-size:clamp(2.8rem,9vw,5.6rem);font-weight:800;letter-spacing:-.03em}
+.role{font-size:1.25rem;margin:.9rem 0 0;max-width:34em}
+.meta{color:var(--muted);margin:.6rem 0 0}
+.bins{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;margin-top:2.2rem}
+.bin{border-radius:10px 10px 4px 4px;padding:.9rem .6rem .7rem;color:#fff;font-weight:600;font-size:.9rem;text-align:center;position:relative}
+.bin::before{content:"";position:absolute;left:12%;right:12%;top:-6px;height:6px;border-radius:4px 4px 0 0;background:inherit;filter:brightness(.85)}
+.b1{background:var(--wet)}.b2{background:var(--dry)}.b3{background:var(--ew)}.b4{background:var(--haz)}
+.bins-note{color:var(--muted);font-size:.85rem;margin:.6rem 0 0}
+section{padding:2.6rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.7rem;font-weight:700;margin-bottom:1.2rem}
+h3{font-size:1.25rem;font-weight:700}
+.sub{color:var(--muted);font-size:.92rem;margin:.25rem 0 .8rem}
+ul{padding-left:1.1rem;margin:.4rem 0}li{margin:.35rem 0;max-width:68ch}
+p{max-width:68ch;margin:.5rem 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:1.4rem 1.4rem 1.1rem;margin-bottom:1rem}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin:.9rem 0 .2rem;padding:0;list-style:none}
+.tags li{margin:0;border:1px solid var(--line);border-radius:999px;padding:.15rem .75rem;font-size:.85rem;background:var(--bg)}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.6rem 1.5rem;margin:0}
+dt{font-weight:600}dd{margin:0;color:var(--muted)}
+.edu{display:grid;gap:1rem}.edu div strong{display:block}
+.edu span,.cert span{color:var(--muted)}
+.contact a{font-weight:600;font-size:1.1rem;display:inline-block;margin-right:1.5rem;padding:.3rem 0}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.85rem}
+@media (max-width:560px){.bins{grid-template-columns:repeat(2,1fr)}dl{grid-template-columns:1fr;gap:.1rem}dd{margin-bottom:.6rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <h1>Vishesh Verma</h1>
+  <p class="role">Web developer building responsive interfaces, Supabase backends and AI features with the Gemini API.</p>
+  <p class="meta">MCA student at Sam Higginbottom University · Prayagraj, Uttar Pradesh</p>
+</header>
+
+<main>
+<section id="projects">
+  <h2>Projects</h2>
+  <article class="card">
+    <h3>ECOSORT</h3>
+    <p class="sub">Smart Waste Segregation and Recycling Recommendation System · Final-year BCA project, supervised by Mr. Jitendra Kumar</p>
+    <ul>
+      <li>An AI-powered system that classifies waste as Wet, Dry, E-Waste or Hazardous using the Google Gemini API (Google AI Studio).</li>
+      <li>I owned the backend and the AI integration. A teammate handled the frontend design.</li>
+    </ul>
+    <ul class="tags" aria-label="Tech stack"><li>HTML</li><li>Tailwind CSS</li><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>Gemini API</li></ul>
+  </article>
+  <article class="card">
+    <h3>Finix</h3>
+    <p class="sub">Finance dashboard UI · Independent project</p>
+    <ul>
+      <li>A finance dashboard that turns financial data into interactive charts with vanilla JavaScript and Chart.js.</li>
+      <li>Built for clean data presentation and a responsive, dashboard-style layout.</li>
+    </ul>
+    <ul class="tags" aria-label="Tech stack"><li>JavaScript</li><li>Chart.js</li></ul>
+  </article>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <article class="card">
+    <h3>Frontend Development Intern</h3>
+    <p class="sub">Synent Technologies</p>
+    <ul>
+      <li>Built three standalone frontend projects: a personal portfolio site, a login page UI and a to-do list application, using HTML, CSS and JavaScript.</li>
+      <li>Turned UI requirements into clean, responsive layouts with attention to structure and usability.</li>
+    </ul>
+  </article>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <dl>
+    <dt>Languages</dt><dd>JavaScript, TypeScript, HTML, C, Python</dd>
+    <dt>Frontend</dt><dd>HTML5, CSS3, Tailwind CSS</dd>
+    <dt>Backend &amp; database</dt><dd>Supabase (PostgreSQL)</dd>
+    <dt>AI integration</dt><dd>Google Gemini API (Google AI Studio)</dd>
+    <dt>Tools</dt><dd>GitHub</dd>
+  </dl>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="edu">
+    <div><strong>Master of Computer Applications (MCA), 2026–present</strong><span>Sam Higginbottom University of Agriculture, Technology and Sciences, Prayagraj</span></div>
+    <div><strong>Bachelor of Computer Application (BCA), 2023–2026</strong><span>United Institute of Management (FUGS), Naini, Prayagraj</span></div>
+    <div><strong>Senior Secondary (XII), PCM, 2020–2022</strong><span>K.B.M. School, Narayanpur, Mirzapur</span></div>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <ul class="cert">
+    <li>Web Development using HTML, CSS, JavaScript · <span>United Institute of Management, July 2024</span></li>
+    <li>Programming in Python · <span>Cisco Networking Academy, August 2025</span></li>
+    <li>Cybersecurity Internship Certificate · <span>Code Alpha, June 2025</span></li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Open to internships and junior web or backend roles.</p>
+  <a href="mailto:vishverma830@gmail.com">vishverma830@gmail.com</a>
+  <a href="https://linkedin.com/in/vishesh-verma-0600763454" rel="noopener">LinkedIn</a>
+  <a href="https://github.com/vishesh4560" rel="noopener">GitHub</a>
+</section>
+</main>
+<footer>© Vishesh Verma</footer>
+</div>
+</body>
+</html>
